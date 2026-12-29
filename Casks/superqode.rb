@@ -1,10 +1,10 @@
 cask "superqode" do
   arch arm: "arm64"
 
-  version "0.8.58,2.52.0"
-  sha256 "097bb634a3b055dacda2d108b7e968594a05f9a43cda70f8d946f2ed28f2f860"
+  version "2.53.0"
+  sha256 "339ed0b8bd9a4834646d4577242462c0fcc47ef0db8ea2fe01cbfb056841b562"
 
-  url "https://github.com/SuperagenticAI/superqode/releases/download/v#{version.csv.second}/SuperQode-#{version.csv.first}-#{arch}.dmg"
+  url "https://github.com/SuperagenticAI/superqode/releases/download/v#{version}/SuperQode-#{version}-#{arch}.dmg"
   name "SuperQode"
   desc "Native macOS harness layer for coding agents and software factories"
   homepage "https://superqode.dev/"
