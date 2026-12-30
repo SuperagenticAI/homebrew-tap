@@ -1,8 +1,8 @@
 cask "superqode" do
   arch arm: "arm64"
 
-  version "2.53.1"
-  sha256 "839e8d1b7a89988da3128218953ea0b3b19a8f77cdba9d1dff1af88669562bf6"
+  version "2.53.2"
+  sha256 "a9977c088c6a1adf1e9cdfd1552ad1576b28292f6c4d7b176b26eafa385ba4dc"
 
   url "https://github.com/SuperagenticAI/superqode/releases/download/v#{version}/SuperQode-#{version}-#{arch}.dmg"
   name "SuperQode"
